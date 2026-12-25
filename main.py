@@ -49,7 +49,7 @@ lengths = [ #lengths in seconds of each loop
     60*60, #60mins
 ]
 ldlflavors = [
-    "Perris", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J"
+    "None (Older)", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J"
 ]
 
 def perform_item(item):
@@ -177,7 +177,7 @@ class CuerFrame(wx.Frame):
         tagid.SetHint("Leave Blank for None")
         addLRsizer.Add(tagid, 0, wx.EXPAND | wx.ALL, 10)
         
-        flavorselLDL = wx.Choice(addLR, choices=["Perris", "A (Azul Large)", "B (Azul Small)", "C (WATT Normal)", "D (WATT Severe)", "E (WATT Hurricane)", "F (WATT Tornado)", "G (WATT Winter)", "H (WATT Storm)", "I (WATT Longform)", "J"])
+        flavorselLDL = wx.Choice(addLR, choices=["None (Older)", "A (Azul Large)", "B (Azul Small)", "C (WATT Normal)", "D (WATT Severe)", "E (WATT Hurricane)", "F (WATT Tornado)", "G (WATT Winter)", "H (WATT Storm)", "I (WATT Longform)", "J"])
         addLRsizer.Add(flavorselLDL, 0, wx.EXPAND | wx.ALL, 10)
         flavorselLDL.Hide()
         
