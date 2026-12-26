@@ -1,0 +1,2 @@
+wxpython
+paramiko==3.5.1
