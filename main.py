@@ -301,7 +301,7 @@ class CuerFrame(wx.Frame):
             global cueinfo
             dlg = CueConfigMenu(self, "Cue Config")
             resp = dlg.ShowModal()
-            if resp == wx.ID_OK:
+            if resp != wx.ID_CANCEL:
                 cueinfo = dlg.getcueconfig()
                 with open(sshpath, "w") as f:
                     f.write(json.dumps(cueinfo))
